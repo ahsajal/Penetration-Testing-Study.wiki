@@ -5,3 +5,6 @@ https://andrax-pentest.org/download
 
 CTF Stega plateform-
 http://51.75.16.174
+
+Insecure Direct Object Reference (IDOR)-
+https://jonbottarini.com/2018/10/09/get-as-image-function-pulls-any-insights-nrql-data-from-any-new-relic-account-idor/
