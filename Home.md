@@ -11,3 +11,6 @@ https://jonbottarini.com/2018/10/09/get-as-image-function-pulls-any-insights-nrq
 
 How to hack like a pornstar -
 https://github.com/HackLikeAPornstar
+
+From Sql injection to Shell-
+https://pentesterlab.com/exercises/from_sqli_to_shell
