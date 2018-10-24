@@ -17,3 +17,6 @@ https://pentesterlab.com/exercises/from_sqli_to_shell
 
 OSCP material
 https://www.dropbox.com/sh/ba0t59c5fnccgms/AACvUbUSflWB1_AAgj8okEUra?dl=0
+
+Penetration Testing site -
+https://lab.pentestit.ru
