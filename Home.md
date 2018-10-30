@@ -37,3 +37,6 @@ https://www.mailinator.com/
 
 Build your own VPN-
 https://danielmiessler.com/blog/building-your-own-dedicated-ipsec-vpn-in-less-than-10-minutes/
+
+XMLvalidator
+https://codebeautify.org/xmlvalidator
