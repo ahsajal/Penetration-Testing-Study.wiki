@@ -22,10 +22,10 @@ https://www.dropbox.com/sh/ba0t59c5fnccgms/AACvUbUSflWB1_AAgj8okEUra?dl=0
 Penetration Testing site -
 https://lab.pentestit.ru
 
-Fuxploider is an open source penetration testing tool
+Fuxploider is an open source penetration testing tool-
 https://github.com/almandin/fuxploider
 
 https://medium.com/week-in-osint/week-in-osint-2018-43-58debdccb92b
 
-A Web Dashbord for Nmap XML Report
+A Web Dashbord for Nmap XML Report-
 https://github.com/Rev3rseSecurity/WebMap
