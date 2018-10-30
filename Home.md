@@ -34,3 +34,6 @@ https://github.com/Rev3rseSecurity/WebMap
 
 Onetime mail dashboard-
 https://www.mailinator.com/
+
+Build your own VPN-
+https://danielmiessler.com/blog/building-your-own-dedicated-ipsec-vpn-in-less-than-10-minutes/
