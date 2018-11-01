@@ -40,3 +40,6 @@ https://danielmiessler.com/blog/building-your-own-dedicated-ipsec-vpn-in-less-th
 
 XMLvalidator
 https://codebeautify.org/xmlvalidator
+
+Awesome Web Security-
+https://github.com/qazbnm456/awesome-web-security/blob/master/README.md
