@@ -43,3 +43,6 @@ https://codebeautify.org/xmlvalidator
 
 Awesome Web Security-
 https://github.com/qazbnm456/awesome-web-security/blob/master/README.md
+
+Unleashing an Ultimate XSS Polyglot-
+https://github.com/0xsobky/HackVault/wiki/Unleashing-an-Ultimate-XSS-Polyglot
