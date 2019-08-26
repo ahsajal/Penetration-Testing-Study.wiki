@@ -45,4 +45,22 @@ Awesome Web Security-
 https://github.com/qazbnm456/awesome-web-security/blob/master/README.md
 
 Unleashing an Ultimate XSS Polyglot-
-https://github.com/0xsobky/HackVault/wiki/Unleashing-an-Ultimate-XSS-Polyglot
+https://github.com/0xsobky/HackVault/wiki/Unleashing-an-Ultimate-XSS-Polyglot\
+
+**bash scripting**
+
+git clone https://github.com/tomnomnom/httprobe.git
+cd httprobe/
+go run main.go (it will result main)
+
+nano ~/.bashrc
+(put this function there) : 
+#######
+httprobe(){
+cd /opt/httprobe
+./main
+}
+#######
+source ~/.bashrc
+cat domains.txt | httprobe 
+
